@@ -2,7 +2,7 @@ require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
 const connectDatabase = require('./config/db');
-const movieRoutes = require('./routes/movieRoutes');
+const movieRoutes = require('./routes/MovieRoutes');
 
 const app = express();
 app.use(cors());
